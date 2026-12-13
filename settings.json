@@ -1,4 +1,10 @@
 {
+    "vim.useSystemClipboard": true,
+    "vim.overrideCopy": false,
+    "vim.handleKeys": {
+        "<C-c>": false,
+        "<C-x>": false
+    },
     "liveServer.settings.donotVerifyTags": true,
     "redhat.telemetry.enabled": false,
     "liveServer.settings.donotShowInfoMsg": true,
@@ -18,12 +24,12 @@
     },
     "C_Cpp.default.compilerPath": "c:\\MinGW\\bin\\gcc.exe",
     "git.autofetch": true,
-    "diffEditor.ignoreTrimWhitespace": false,
+    "diffEditor.ignoreTrimWhitespace": true,
     "workbench.secondarySideBar.defaultVisibility": "hidden",
     "chat.disableAIFeatures": true,
     "nightswitch.themeDay": "i",
     "nightswitch.location": "-33.87, 151.21",
-    "workbench.colorTheme": "Abyss",
+    "workbench.colorTheme": "White Night",
     "editor.formatOnSave": true,
     "editor.suggest.insertMode": "replace",
     "terminal.integrated.fontFamily": "MesloLGS NF",
@@ -245,5 +251,10 @@
         }
     ],
     "editor.suggest.showStatusBar": true,
-    "workbench.activityBar.location": "hidden"
+    "fiveServer.ignore": [
+        "venv"
+    ],
+    "fiveServer.navigate": true,
+    "tailwindDocs.useSimpleBrowser": false,
+    "extensions.ignoreRecommendations": true
 }
