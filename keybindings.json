@@ -103,12 +103,12 @@
     // Place your key bindings in this file to override the defaults
     // NAVIGATION
     {
-        "key": "ctrl+shift+a",
+        "key": "ctrl+a",
         "command": "workbench.action.terminal.focusNext",
         "when": "terminalFocus"
     },
     {
-        "key": "ctrl+shift+b",
+        "key": "ctrl+b",
         "command": "workbench.action.terminal.focusPrevious",
         "when": "terminalFocus"
     },
